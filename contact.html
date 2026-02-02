@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Débora Nacapamba</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="logo">DN</a>
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">
+                    <i class="fas fa-home"></i> Início
+                </a></li>
+                <li><a href="about.html" class="nav-link">
+                    <i class="fas fa-user"></i> Sobre Mim
+                </a></li>
+                <li><a href="contact.html" class="nav-link active">
+                    <i class="fas fa-envelope"></i> Contacto
+                </a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title animate-fade-in">
+                Entre em <span class="gradient-text">Contacto</span>
+            </h1>
+            <p class="page-subtitle animate-fade-in">
+                Tem uma ideia, projeto ou oportunidade? Adoraria ouvir de você!
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <h2 class="form-title">Envie uma Mensagem</h2>
+                    <div id="successMessage" class="success-message" style="display: none;">
+                        <div class="success-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h3>Mensagem Enviada!</h3>
+                        <p>Obrigada pelo seu contacto. Responderei em breve!</p>
+                    </div>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nome Completo</label>
+                            <input type="text" id="name" name="name" placeholder="Seu nome" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Assunto</label>
+                            <input type="text" id="subject" name="subject" placeholder="Assunto da mensagem" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensagem</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Escreva sua mensagem aqui..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            Enviar Mensagem <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info-wrapper">
+                    <!-- Angola Image -->
+                    <div class="location-image">
+                        <img src="https://images.unsplash.com/photo-1630343350724-2eafe052719f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhbmdvbGElMjBsdWFuZGElMjBjaXR5JTIwbGFuZHNjYXBlfGVufDF8fHx8MTc3MDA2MDIxM3ww&ixlib=rb-4.1.0&q=80&w=1080" 
+                             alt="Angola">
+                        <div class="location-overlay">
+                            <p>Baseada em</p>
+                            <h3>Angola 🇦🇴</h3>
+                        </div>
+                    </div>
+
+                    <!-- Contact Cards -->
+                    <div class="contact-cards">
+                        <h3 class="cards-title">Informações de Contacto</h3>
+                        
+                        <a href="mailto:deboranawendy14@gmail.com" class="contact-info-card">
+                            <div class="info-card-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <p class="info-card-label">Email</p>
+                                <p class="info-card-value">deboranawendy14@gmail.com</p>
+                            </div>
+                        </a>
+
+                        <div class="contact-info-card">
+                            <div class="info-card-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <p class="info-card-label">Localização</p>
+                                <p class="info-card-value">Angola</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-card">
+                            <div class="info-card-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <p class="info-card-label">Disponibilidade</p>
+                                <p class="info-card-value">Segunda a Sexta</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Links -->
+                    <div class="social-box">
+                        <h3 class="social-title">Conecte-se Comigo</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link linkedin">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="social-link github">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="#" class="social-link instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-box">
+                <h2>Vamos Trabalhar Juntos!</h2>
+                <p>Estou sempre aberta a novas oportunidades, colaborações e conversas sobre tecnologia.</p>
+                <a href="mailto:deboranawendy14@gmail.com" class="btn btn-white">
+                    <i class="fas fa-envelope"></i> Enviar Email
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
